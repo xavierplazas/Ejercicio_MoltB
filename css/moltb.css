@@ -1,0 +1,539 @@
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Capçalera */
+.header {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    background-color: rgb(243, 245, 242);
+}
+
+
+.logo-text {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    
+}
+
+.logo {
+    width: 200px;
+    height: 8em;
+    margin-left: 100px;
+}
+
+.title {
+    font-size: 7em;
+    font-weight: bold;
+    
+}
+.social-icons {
+    display: flex;
+    gap: 10px;
+    margin-left: auto;
+   justify-content: left;
+}
+
+.social-icons a {
+    color: #000;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+
+
+/* Fi Capçalera */
+
+/* Menú de navegació */
+
+
+  
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+  .menu-links a {
+    margin-left: 20px;
+    color: white;
+    text-decoration: none;
+  }
+
+
+
+nav {
+    background-color: rgba(0, 0, 0, 0.05);
+    color: white;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2em;
+    padding: 1em;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    font-family: sans-serif;
+    font-size: 1.5rem;
+    transition: color 0.3s;
+}
+
+.navbar-nav .nav-link {
+    font-size: 18px;
+    padding: 10px 15px;
+    font-weight: 500;
+    color: #1a1a1a;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #007bff;
+}
+
+
+/* Fi Menú navegació */
+
+/* Secció Principal */
+section {
+    /* background-color: #f9eede; */
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+section h2 {
+    text-align: center;
+    justify-content: center;
+    font-size: 45px;
+}
+
+.video-container {
+    position: relative;
+    display: inline-block;
+    width: 100%;
+}
+
+.text-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    background-color: transparent;
+    font-size: 50px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Fi zona principal */
+
+/* Peu */
+.footer {
+    background-color: #1e2a3805;
+    color: #000;
+    padding: 30px 20px;
+    font-family: 'Poppins', sans-serif;
+    text-align: center;
+}
+
+.footer-container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.footer h2 {
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.footer p {
+    font-size: 16px;
+    margin-bottom: 20px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-bottom: 20px;
+}
+
+.footer-links a {
+    color: #000;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.footer-links a:hover {
+    color: #0077cc;
+}
+
+
+.footer-copy {
+    font-size: 14px;
+    color: #888;
+}
+
+
+
+/* Fi Peu */
+
+/* Section de pàgina QueesmoltB */
+
+.contenedor {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2em;
+    gap: 2em;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.cajaFoto img {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.cajaTexto {
+    max-width: 500px;
+    font-family: sans-serif;
+    text-align: justify;
+}
+
+.cajaTexto h2 {
+    margin-bottom: 0.5em;
+}
+
+@media (max-width: 768px) {
+    .contenedor {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .cajaFoto img {
+        max-width: 100%;
+    }
+}
+
+/*Fi Section de pàgina QuiesmoltB */
+
+/* Section Viu Barcelona */
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2em;
+    padding: 2em;
+    max-width: 1200px;
+    margin: auto;
+
+}
+
+
+.caja {
+    text-align: center;
+    font-family: sans-serif;
+}
+
+.caja img {
+    width: 300px;
+    height: 200px;
+    border-radius: 8px;
+
+
+}
+
+.caja h3 {
+    margin-top: 0.5em;
+}
+
+.caja a {
+    text-decoration: none;
+    color: #000;
+    transition: color 0.3s;
+}
+
+.caja a:hover {
+    color: #0077cc;
+}
+
+@media (max-width: 768px) {
+    .galeria {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Fi section Viu Barcelona */
+
+/* Section Bloc */
+
+.paginaBlog {
+    display: flex;
+    flex-direction: row-reverse;
+    max-width: 1200px;
+    margin: auto;
+    padding: 2em;
+    gap: 2em;
+    font-family: sans-serif;
+}
+
+.sidebar {
+    flex: 1;
+    max-width: 250px;
+}
+
+.sidebar h2 {
+    margin-bottom: 1em;
+    font-size: 1.2em;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar li {
+    margin-bottom: 0.5em;
+}
+
+.sidebar a {
+    text-decoration: none;
+    color: #0077cc;
+    transition: color 0.3s;
+}
+
+.sidebar a:hover {
+    color: #005a99;
+}
+
+.entradesBlog {
+    flex: 3;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2em;
+}
+
+.entrada {
+    width: 320px;
+    background-color: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+.entrada img {
+    width: 200px;
+    height: 200px;
+}
+
+.entrada h3 {
+    margin: 15px 10px 10px;
+    font-size: 1.4em;
+    color: #333;
+}
+
+.entrada p {
+    margin: 0 20px;
+    text-align: justify;
+    color: #555;
+    font-size: 0.95em;
+    line-height: 1.5;
+}
+
+.entrada p:last-child {
+    margin-top: 15px;
+    font-weight: bold;
+    color: #0077cc;
+    cursor: pointer;
+    text-align: center;
+}
+
+.entrada p:last-child:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    .paginaBlog {
+        flex-direction: column;
+    }
+
+    .entradesBlog {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+        max-width: 100%;
+    }
+}
+
+/* Avís de Cookies */
+#cookie-banner {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background-color: #2b2b2b;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    font-size: 14px;
+    z-index: 9999;
+    display: none;
+}
+
+#cookie-banner button {
+    margin-left: 10px;
+    padding: 8px 12px;
+    background-color: #4caf50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#cookie-banner button:hover {
+    background-color: #45a049;
+}
+
+/* Fi avís per cookies */
+/* Pàgines dels vídeos de ViuBarcelona */
+
+.video-caja {
+    width: 80%;
+    max-width: 800px;
+    height: 450px;
+    /* Relación 16:9 */
+    margin: 40px auto;
+    background-color: #f0f0f0;
+    border: 2px solid #ccc;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.video-caja iframe,
+.video-caja video {
+    width: 100%;
+    height: 100%;
+    border: none;
+    border-radius: 12px;
+}
+
+/* Pàgines de ViuBarcelona */
+.titolhistories {
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.texthistories {
+    text-align: justify;
+}
+
+/* Fi de pàgines de ViuBarcelona */
+/* Pàgina de Col.laboració */
+h4 {
+    margin-top: 40px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+/* --- BREAKPOINT 1024px --- */
+@media (max-width: 1024px) {
+    .title {
+        font-size: 42px;
+    }
+
+    .logo {
+        width: 70px;
+        height: 70px;
+    }
+
+    .social-icons {
+        font-size: 24px;
+    }
+}
+
+/* --- BREAKPOINT 768px --- */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 15px;
+    }
+    .logo{
+        height: 50px;
+    }
+
+    .logo-text {
+        margin-bottom: 10px;
+    }
+
+    .title {
+        font-size: 36px;
+    }
+
+    .social-icons {
+        align-self: center;
+        font-size: 22px;
+        gap: 12px;
+    }
+}
+
+/* --- BREAKPOINT 640px --- */
+@media (max-width: 640px) {
+    .title {
+        font-size: 28px;
+    }
+
+    .logo {
+        width: 50px;
+        height: 50px;
+        margin-right: 10px;
+    }
+
+    .social-icons {
+        font-size: 20px;
+        gap: 10px;
+    }
+}
+/* --- VIDEO RESPONSIVE --- */
+.video-container video {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+/* --- RESPONSIVE EN DIFERENTES TAMAÑOS --- */
+@media (max-width: 1024px) {
+    .text-overlay {
+        font-size: 32px;
+    }
+}
+
+@media (max-width: 768px) {
+    .text-overlay {
+        font-size: 24px;
+    }
+}
+
+@media (max-width: 640px) {
+    .text-overlay {
+        font-size: 18px;
+    }
+}
